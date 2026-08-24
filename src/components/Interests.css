@@ -1,0 +1,119 @@
+/* Interests Section Styles */
+.interests-section {
+  position: relative;
+  z-index: 1;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.75rem;
+}
+
+.interest-card {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 250px;
+  position: relative;
+  transition: all var(--transition-normal);
+  border-color: rgba(99, 102, 241, 0.2);
+  background: rgba(13, 20, 37, 0.7);
+}
+
+.card-corner-glow {
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 210, 255, 0.15), transparent 70%);
+  pointer-events: none;
+  transition: all var(--transition-normal);
+}
+
+.interest-card:hover .card-corner-glow {
+  transform: scale(1.4);
+  background: radial-gradient(circle, rgba(0, 210, 255, 0.25), transparent 70%);
+}
+
+.interest-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.interest-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(0, 210, 255, 0.15));
+  border: 1px solid rgba(0, 210, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cyan-400);
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.15);
+  transition: all var(--transition-normal);
+}
+
+.interest-card:hover .interest-icon-box {
+  transform: scale(1.1) rotate(5deg);
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.3), rgba(168, 85, 247, 0.3));
+  border-color: var(--cyan-400);
+  box-shadow: 0 0 25px rgba(0, 210, 255, 0.35);
+}
+
+.card-index-indicator {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: rgba(148, 163, 184, 0.25);
+  letter-spacing: 0.05em;
+  transition: color var(--transition-fast);
+}
+
+.interest-card:hover .card-index-indicator {
+  color: rgba(0, 210, 255, 0.6);
+}
+
+.interest-card-content {
+  margin-bottom: 1.5rem;
+}
+
+.interest-title {
+  font-size: 1.25rem;
+  color: var(--text-white);
+  margin-bottom: 0.65rem;
+  line-height: 1.35;
+}
+
+.interest-description {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Individual Card Accents */
+.card-1:hover { border-color: rgba(0, 210, 255, 0.5); }
+.card-2:hover { border-color: rgba(56, 189, 248, 0.5); }
+.card-3:hover { border-color: rgba(168, 85, 247, 0.5); }
+.card-4:hover { border-color: rgba(99, 102, 241, 0.5); }
+.card-5:hover { border-color: rgba(16, 185, 129, 0.5); }
+
+@media (max-width: 640px) {
+  .interests-grid {
+    grid-template-columns: 1fr;
+  }
+}
