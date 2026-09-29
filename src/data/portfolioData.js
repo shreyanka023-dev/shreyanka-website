@@ -16,8 +16,8 @@ export const personalInfo = {
   location: "India", // General regional placeholder
   // Social link placeholders - configured cleanly for adding real URLs later
   socialLinks: {
-    github: null, // Replace with your GitHub profile URL (e.g. "https://github.com/username")
-    linkedin: null, // Replace with your LinkedIn profile URL (e.g. "https://linkedin.com/in/username")
+    github: https://github.com/shreyanka023-dev
+    linkedin: https://www.linkedin.com/in/shreyanka-s-m-383336384/
   },
 };
 
@@ -208,7 +208,7 @@ export const projectsData = [
     },
     tags: ["IoT", "Automation", "Sensors", "Hardware Integration"],
     icon: "Radio",
-    githubUrl: null, // Placeholder: Add your GitHub repo link when ready
+    githubUrl: https://github.com/shreyanka023-dev
     demoUrl: null, // Placeholder: Add live demo or video link when ready
   },
   {
@@ -230,7 +230,7 @@ export const projectsData = [
     },
     tags: ["Python", "C", "Programming", "Problem Solving"],
     icon: "FolderGit2",
-    githubUrl: null, // Placeholder: Add your GitHub repo link when ready
+    githubUrl: https://github.com/shreyanka023-dev
     demoUrl: null,
   },
 ];
